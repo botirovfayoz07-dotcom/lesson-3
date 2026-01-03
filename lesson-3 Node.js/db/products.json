@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "products_name": "Samsung",
+        "price": "2000000",
+        "category_id": "1",
+        "count": 1,
+        "createdAt": "1/2/2026, 12:44:13 PM"
+    },
+    {
+        "id": 2,
+        "products_name": "Artel",
+        "price": "1800000",
+        "category_id": "1",
+        "count": 1,
+        "createdAt": "1/2/2026, 12:44:26 PM"
+    },
+    {
+        "id": 3,
+        "products_name": "Acer",
+        "price": "1800000",
+        "category_id": "2",
+        "count": 1,
+        "createdAt": "1/2/2026, 12:44:41 PM"
+    },
+    {
+        "id": 4,
+        "products_name": "Lg",
+        "price": "1800000",
+        "category_id": "2",
+        "count": 1,
+        "createdAt": "1/2/2026, 12:44:46 PM"
+    },
+    {
+        "id": 5,
+        "products_name": "Hp",
+        "price": "1800000",
+        "category_id": "2",
+        "count": 1,
+        "createdAt": "1/2/2026, 12:44:52 PM"
+    }
+]

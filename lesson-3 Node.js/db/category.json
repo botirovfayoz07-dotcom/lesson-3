@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "category_name": "Telefonlar",
+        "createdAt": "1/2/2026, 12:42:19 PM"
+    },
+    {
+        "id": 2,
+        "category_name": "Noutbooklar",
+        "createdAt": "1/2/2026, 12:42:31 PM"
+    }
+]
